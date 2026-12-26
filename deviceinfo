@@ -6,7 +6,7 @@ deviceinfo_halium_version="13"
 
 # Kernel: Droidian nabu (base ArrowOS 13.1, 4.14.180) + halium.config, copia locale.
 # Quando ci sarà un fork pubblico, sostituire con l'URL git.
-deviceinfo_kernel_source="https://github.com/Giovix64/linux-android-xiaomi-nabu.git"
+deviceinfo_kernel_source="https://github.com/0312birdzhang/linux-android-xiaomi-nabu.git"
 deviceinfo_kernel_source_branch="halium-13.0"
 deviceinfo_kernel_defconfig="nabu_droidian_defconfig halium.config"
 deviceinfo_kernel_clang_compile="true"
