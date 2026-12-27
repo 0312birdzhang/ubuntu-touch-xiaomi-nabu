@@ -40,7 +40,7 @@ chown -R root:root "$MNT/etc/nabu-pen.conf" "$MNT/usr/local/bin" "$MNT/usr/share
 
 # servizi di sistema
 mkdir -p "$MNT/etc/systemd/system/multi-user.target.wants"
-for s in nabu-wlan-on nabu-pen-enable nabu-pen-bridge nabu-clicks-install nabu-grow-userdata; do
+for s in nabu-wlan-on nabu-pen-enable nabu-keyboard-enable nabu-pen-bridge nabu-clicks-install nabu-grow-userdata; do
     ln -sf "/etc/systemd/system/$s.service" "$MNT/etc/systemd/system/multi-user.target.wants/$s.service"
 done
 # servizi utente (sessione Lomiri)

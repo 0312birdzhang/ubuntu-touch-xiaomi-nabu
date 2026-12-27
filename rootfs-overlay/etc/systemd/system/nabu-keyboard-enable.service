@@ -1,0 +1,11 @@
+[Unit]
+Description=Xiaomi Keyboard: enable pogo pin keyboard MCU
+After=lxc-android-config.service
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/bin/sh -c 'for i in $(seq 30); do if [ -w /sys/devices/platform/soc/soc:xiaomi_keyboard/xiaomi_keyboard_conn_status ]; then echo enable_keyboard > /sys/devices/platform/soc/soc:xiaomi_keyboard/xiaomi_keyboard_conn_status && exit 0; fi; sleep 1; done; exit 1'
+
+[Install]
+WantedBy=multi-user.target
